@@ -159,7 +159,7 @@ Interested in building intelligent web systems, collaborating on open-source sof
   <a href="https://instagram.com/dodot_coy" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FF003C" alt="Instagram" />
   </a>
-  <a href="mailto:?subject=ARTIFISIAL_DEVELOPER%20%3A%3A%20ENGINEERING%20COLLABORATION" target="_blank">
+  <a href="mailto:?subject=ARTIFISIAL_DEVELOPER%20%3A%3A%20ENGINEERING%20COLLABORATION" target="fredapacitan@gmail.com">
     <img src="https://img.shields.io/badge/DIRECT_EMAIL-FF003C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
   </a>
 </p>
